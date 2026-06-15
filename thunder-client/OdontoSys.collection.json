@@ -1,0 +1,482 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "OdontoSys API",
+  "collectionId": "odontosys-collection-001",
+  "dateExported": "2026-06-15",
+  "version": "1.2",
+  "folders": [
+    {
+      "id": "f-auth",
+      "name": "Auth",
+      "containerId": ""
+    },
+    {
+      "id": "f-usuarios",
+      "name": "Usuários",
+      "containerId": ""
+    },
+    {
+      "id": "f-especialidades",
+      "name": "Especialidades",
+      "containerId": ""
+    },
+    {
+      "id": "f-dentistas",
+      "name": "Dentistas",
+      "containerId": ""
+    },
+    {
+      "id": "f-pacientes",
+      "name": "Pacientes",
+      "containerId": ""
+    },
+    {
+      "id": "f-consultas",
+      "name": "Consultas",
+      "containerId": ""
+    }
+  ],
+  "requests": [
+    {
+      "id": "r-01",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-auth",
+      "name": "Registrar Usuário Admin",
+      "url": "http://localhost:8080/api/auth/registrar",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Administrador\",\n  \"cpf\": \"000.000.000-00\",\n  \"email\": \"admin@odontosys.com\",\n  \"senha\": \"admin123\",\n  \"perfil\": \"ADMIN\"\n}"
+      }
+    },
+    {
+      "id": "r-02",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-auth",
+      "name": "Login",
+      "url": "http://localhost:8080/api/auth/login",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"admin@odontosys.com\",\n  \"senha\": \"admin123\"\n}"
+      }
+    },
+    {
+      "id": "r-03",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-usuarios",
+      "name": "Listar Usuários",
+      "url": "http://localhost:8080/api/usuarios",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-04",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-usuarios",
+      "name": "Buscar Usuário por ID",
+      "url": "http://localhost:8080/api/usuarios/1",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-05",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-usuarios",
+      "name": "Criar Usuário Dentista",
+      "url": "http://localhost:8080/api/usuarios",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Dr. Dentista Login\",\n  \"cpf\": \"100.100.100-10\",\n  \"email\": \"dentista.login@odontosys.com\",\n  \"senha\": \"senha123\",\n  \"perfil\": \"DENTISTA\"\n}"
+      }
+    },
+    {
+      "id": "r-06",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-usuarios",
+      "name": "Atualizar Usuário",
+      "url": "http://localhost:8080/api/usuarios/1",
+      "method": "PUT",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Admin Atualizado\",\n  \"cpf\": \"000.000.000-00\",\n  \"email\": \"admin@odontosys.com\",\n  \"senha\": \"admin123\",\n  \"perfil\": \"ADMIN\"\n}"
+      }
+    },
+    {
+      "id": "r-07",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-usuarios",
+      "name": "Deletar Usuário",
+      "url": "http://localhost:8080/api/usuarios/99",
+      "method": "DELETE",
+      "headers": []
+    },
+    {
+      "id": "r-08",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-especialidades",
+      "name": "Listar Especialidades",
+      "url": "http://localhost:8080/api/especialidades",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-09",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-especialidades",
+      "name": "Criar Especialidade — Ortodontia",
+      "url": "http://localhost:8080/api/especialidades",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Ortodontia\"\n}"
+      }
+    },
+    {
+      "id": "r-10",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-especialidades",
+      "name": "Criar Especialidade — Endodontia",
+      "url": "http://localhost:8080/api/especialidades",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Endodontia\"\n}"
+      }
+    },
+    {
+      "id": "r-11",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-especialidades",
+      "name": "Atualizar Especialidade",
+      "url": "http://localhost:8080/api/especialidades/1",
+      "method": "PUT",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Ortodontia Avançada\"\n}"
+      }
+    },
+    {
+      "id": "r-12",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-especialidades",
+      "name": "Deletar Especialidade",
+      "url": "http://localhost:8080/api/especialidades/99",
+      "method": "DELETE",
+      "headers": []
+    },
+    {
+      "id": "r-13",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-dentistas",
+      "name": "Listar Dentistas",
+      "url": "http://localhost:8080/api/dentistas",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-14",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-dentistas",
+      "name": "Buscar Dentista por ID",
+      "url": "http://localhost:8080/api/dentistas/1",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-15",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-dentistas",
+      "name": "Criar Dentista",
+      "url": "http://localhost:8080/api/dentistas",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Dr. Carlos Silva\",\n  \"cpf\": \"222.222.222-22\",\n  \"email\": \"carlos@odontosys.com\",\n  \"cro\": \"CRO-SP 12345\",\n  \"especialidadeIds\": [1, 2]\n}"
+      }
+    },
+    {
+      "id": "r-16",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-dentistas",
+      "name": "Atualizar Dentista",
+      "url": "http://localhost:8080/api/dentistas/1",
+      "method": "PUT",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Dr. Carlos Silva Jr.\",\n  \"cpf\": \"222.222.222-22\",\n  \"email\": \"carlos@odontosys.com\",\n  \"cro\": \"CRO-SP 12345\",\n  \"especialidadeIds\": [1]\n}"
+      }
+    },
+    {
+      "id": "r-17",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-dentistas",
+      "name": "Deletar Dentista",
+      "url": "http://localhost:8080/api/dentistas/99",
+      "method": "DELETE",
+      "headers": []
+    },
+    {
+      "id": "r-18",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-pacientes",
+      "name": "Listar Pacientes",
+      "url": "http://localhost:8080/api/pacientes",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-19",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-pacientes",
+      "name": "Buscar Paciente por ID",
+      "url": "http://localhost:8080/api/pacientes/1",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-20",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-pacientes",
+      "name": "Criar Paciente",
+      "url": "http://localhost:8080/api/pacientes",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"João da Silva\",\n  \"cpf\": \"444.444.444-44\",\n  \"email\": \"joao@email.com\",\n  \"telefone\": \"(11) 91111-1111\"\n}"
+      }
+    },
+    {
+      "id": "r-21",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-pacientes",
+      "name": "Atualizar Paciente",
+      "url": "http://localhost:8080/api/pacientes/1",
+      "method": "PUT",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"João da Silva Atualizado\",\n  \"cpf\": \"444.444.444-44\",\n  \"email\": \"joao.novo@email.com\",\n  \"telefone\": \"(11) 98888-5678\"\n}"
+      }
+    },
+    {
+      "id": "r-22",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-pacientes",
+      "name": "Deletar Paciente",
+      "url": "http://localhost:8080/api/pacientes/99",
+      "method": "DELETE",
+      "headers": []
+    },
+    {
+      "id": "r-23",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Listar Todas as Consultas",
+      "url": "http://localhost:8080/api/consultas",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-24",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Listar Consultas por Dentista",
+      "url": "http://localhost:8080/api/consultas?dentistaId=1",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-25",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Buscar Consulta por ID",
+      "url": "http://localhost:8080/api/consultas/1",
+      "method": "GET",
+      "headers": []
+    },
+    {
+      "id": "r-26",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Agendar Consulta",
+      "url": "http://localhost:8080/api/consultas",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"descricao\": \"Consulta de rotina e limpeza\",\n  \"dataInicio\": \"2026-08-15T09:00:00\",\n  \"dataFim\": \"2026-08-15T10:00:00\",\n  \"pacienteId\": 1,\n  \"dentistaId\": 1,\n  \"usuarioId\": 1\n}"
+      }
+    },
+    {
+      "id": "r-27",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Agendar Consulta — Conflito (deve dar erro)",
+      "url": "http://localhost:8080/api/consultas",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"descricao\": \"Outra consulta no mesmo horário\",\n  \"dataInicio\": \"2026-08-15T09:30:00\",\n  \"dataFim\": \"2026-08-15T10:30:00\",\n  \"pacienteId\": 1,\n  \"dentistaId\": 1,\n  \"usuarioId\": 1\n}"
+      }
+    },
+    {
+      "id": "r-28",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Agendar — Data Passada (deve dar erro)",
+      "url": "http://localhost:8080/api/consultas",
+      "method": "POST",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"descricao\": \"Consulta no passado\",\n  \"dataInicio\": \"2020-01-01T09:00:00\",\n  \"dataFim\": \"2020-01-01T10:00:00\",\n  \"pacienteId\": 1,\n  \"dentistaId\": 1,\n  \"usuarioId\": 1\n}"
+      }
+    },
+    {
+      "id": "r-29",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Atualizar Consulta",
+      "url": "http://localhost:8080/api/consultas/1",
+      "method": "PUT",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"descricao\": \"Consulta atualizada — limpeza e avaliação\",\n  \"dataInicio\": \"2026-08-15T09:00:00\",\n  \"dataFim\": \"2026-08-15T10:30:00\",\n  \"pacienteId\": 1,\n  \"dentistaId\": 1,\n  \"usuarioId\": 1\n}"
+      }
+    },
+    {
+      "id": "r-30",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Cancelar Consulta",
+      "url": "http://localhost:8080/api/consultas/1/cancelar",
+      "method": "PATCH",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"motivoCancelamento\": \"Paciente não pode comparecer na data agendada\"\n}"
+      }
+    },
+    {
+      "id": "r-31",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Cancelar Sem Motivo (deve dar erro)",
+      "url": "http://localhost:8080/api/consultas/1/cancelar",
+      "method": "PATCH",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{}"
+      }
+    },
+    {
+      "id": "r-32",
+      "colId": "odontosys-collection-001",
+      "containerId": "f-consultas",
+      "name": "Deletar Consulta",
+      "url": "http://localhost:8080/api/consultas/99",
+      "method": "DELETE",
+      "headers": []
+    }
+  ]
+}
